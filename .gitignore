@@ -1,0 +1,17 @@
+# окружение
+.venv/
+
+# python-артефакты
+__pycache__/
+*.py[cod]
+
+# jupyter
+.ipynb_checkpoints/
+
+# кэши вычислений (эмбеддинги, скоры CE, ответы LLM) — воссоздаются прогоном
+cache_emb/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store

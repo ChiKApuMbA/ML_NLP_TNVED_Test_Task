@@ -1,0 +1,21 @@
+# Точные версии из рабочего окружения (Python 3.12).
+#
+# Важно про установку (описано также в README):
+#   - torch CPU-сборкой:   --index-url https://download.pytorch.org/whl/cpu
+#     (на GPU-машине - обычный torch с CUDA той же версии)
+#   - llama-cpp-python ставится готовым wheel под целевое железо:
+#     CPU:  --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+#     CUDA: --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu124
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.0
+scikit-learn==1.9.0
+rank-bm25==0.2.2
+pymorphy3==2.0.6
+pymorphy3-dicts-ru==2.4.417150.4580142
+torch==2.13.0
+transformers==5.15.0
+tokenizers==0.22.2
+sentence-transformers==6.0.0
+huggingface-hub==1.28.0
+llama-cpp-python==0.3.35
