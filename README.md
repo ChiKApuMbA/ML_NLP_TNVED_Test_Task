@@ -148,3 +148,7 @@ out/predictions.csv  # сдаваемый результат
 
 Точные пины - в `requirements.txt` (Python 3.12, torch 2.13.0, sentence-transformers
 6.0.0, llama-cpp-python 0.3.35, полный список в файле). Модели: `deepvk/USER-bge-m3` и `Qwen/Qwen2.5-7B-Instruct-GGUF` q6_k; обе фиксируются кэшем HF на этапе предзагрузки.
+
+## Разбор ошибок
+
+Анализ ошибочных/сомнительных случаев - в [error_analysis.md](error_analysis.md).
